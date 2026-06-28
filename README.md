@@ -7,7 +7,6 @@ actually solve problems.
 Always curious, always learning — and constantly looking for
 ways to use tech to create real impact. 🚀
 
----
 
 ## 🧠 What I Do
 
@@ -15,7 +14,6 @@ I work at the intersection of AI and technology —
 from training AI models to writing code and annotating data.
 I enjoy turning complex problems into simple solutions.
 
----
 
 ## 🛠️ My Skills
 
@@ -24,7 +22,6 @@ I enjoy turning complex problems into simple solutions.
 - Data Annotation & Prompt Engineering
 - Software Engineering
 
----
 
 ## 💼 Experience
 
@@ -32,23 +29,19 @@ I enjoy turning complex problems into simple solutions.
 - 🎓 PLP Africa — Software Engineering Program
 - 🎓 Computing & Informatics @ Karatina University
 
----
 
 ## 🚀 My Projects
 
+- 🎮 [Rock Paper Scissors Game](https://github.com/LornaMeria/rock-paper-scissors)
 - 🔗 [Python Projects](https://github.com/LornaMeria/Merlo)
 
----
+  
 
 ## 📊 GitHub Stats
-
-
 
 ![Lorna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=LornaMeria&show_icons=true&theme=tokyonight)
 
 
-
----
 
 ## 📬 Reach Me
 
