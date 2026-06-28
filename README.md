@@ -32,8 +32,9 @@ I enjoy turning complex problems into simple solutions.
 
 ## 🚀 My Projects
 
-- 🎮 [Rock Paper Scissors Game](https://github.com/LornaMeria/rock-paper-scissors)
 - 🔗 [Python Projects](https://github.com/LornaMeria/Merlo)
+- 🎮 [Rock Paper Scissors Game](https://github.com/LornaMeria/rock-paper-scissors)
+
 
   
 
